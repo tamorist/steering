@@ -171,6 +171,8 @@ Each part of the proposal follows from this:
   <figcaption>Who carries what: by position in the system, not by blame</figcaption>
 </figure>
 
+An illustrated walk-through of this reasoning, with a map of roles from the fuel source to the household, is on *Beyond Blame*, a companion page of the sister site *Rewrite the Rules* [↗](https://tamorist.github.io/rewrite/roles/).
+
 *See: §4.1, §4.2, §4.3 / Parts 2, 5, 6*
 
 ### C3. Won't the wealthy just move their money elsewhere?

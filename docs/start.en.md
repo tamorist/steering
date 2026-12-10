@@ -276,6 +276,7 @@ A civilization that grew without steering now has to learn to **steer within lim
 **Read more**
 
 - One-page overview [→](overview.md)
+- *Rewrite the Rules*: the proposal on one illustrated page (sister site) [↗](https://tamorist.github.io/rewrite/)
 - Essay: *Why Now?* [→](why-now.md)
 - Package proposal: *Steering Within Limits* [→](package.md)
 - Proposal C: Planetary OS (summary) [→](proposals/c-summary.md)

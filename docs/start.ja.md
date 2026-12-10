@@ -276,6 +276,7 @@ Youth GCC には、強制する力はありません。その代わりに、政�
 **あわせて読みたい**
 
 - 1ページ概要[→](overview.md)
+- 「ルールを書き換える」：提案を1ページの図解で（姉妹サイト）[↗](https://tamorist.github.io/rewrite/)
 - 「なぜ今か」[→](why-now.md)
 - パッケージ提案書「限界の内側で、舵を取る」[→](package.md)
 - 提案C：Planetary OS（要約）[→](proposals/c-summary.md)
