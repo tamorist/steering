@@ -234,3 +234,8 @@ The first edition of that blueprint is here. It isn't perfect. That is exactly w
 The people at the helm won't be anyone special. They will be each of us who picks up this blueprint.
 
 Thank you for reading to the end.
+
+
+---
+
+This document is also published on: [Substack (English)](https://ttmori.substack.com/p/the-first-step-a-blueprint-and-the)

@@ -202,4 +202,4 @@ Part 5 turns to the engine of the whole design: **the Citizen Dividend**. In Par
 
 ---
 
-This document is also published on: [note (Japanese)](https://note.com/ttmori/n/n0127d9ee04c9)
+This document is also published on: [note (Japanese)](https://note.com/ttmori/n/n0127d9ee04c9) · [Substack (English)](https://ttmori.substack.com/p/giving-future-generations-a-voice)

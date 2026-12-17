@@ -206,4 +206,4 @@ Planetary OS では、これをさらに発展させる案も検討していま�
 
 ---
 
-この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/n0127d9ee04c9)
+この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/n0127d9ee04c9) · [Substack（英語）](https://ttmori.substack.com/p/giving-future-generations-a-voice)

@@ -310,4 +310,4 @@ We'll answer those questions, and look at what it really means for a policy to r
 
 ---
 
-This document is also published on: [note (Japanese)](https://note.com/ttmori/n/n5e9395aa8df7)
+This document is also published on: [note (Japanese)](https://note.com/ttmori/n/n5e9395aa8df7) · [Substack (English)](https://ttmori.substack.com/p/planetary-os-the-big-picture)

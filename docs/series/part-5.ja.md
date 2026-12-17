@@ -330,4 +330,4 @@ BEIを負担するのは、大きな資産を持つ層と企業の利益です�
 
 ---
 
-この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/n84695650a13b)
+この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/n84695650a13b) · [Substack（英語）](https://ttmori.substack.com/p/not-sacrifice-but-gain-designing)

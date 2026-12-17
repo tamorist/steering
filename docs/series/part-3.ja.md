@@ -342,4 +342,4 @@ SASは発想を逆にします。
 
 ---
 
-この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/ncdf3f11504d1)
+この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/ncdf3f11504d1) · [Substack（英語）](https://ttmori.substack.com/p/sas-a-cap-that-only-moves-one-way)

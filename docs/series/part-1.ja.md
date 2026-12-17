@@ -186,4 +186,4 @@
 
 ---
 
-この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/nf4d1edd6c44a)
+この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/nf4d1edd6c44a) · [Substack（英語）](https://ttmori.substack.com/p/why-hasnt-all-this-effort-changed)

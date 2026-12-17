@@ -344,4 +344,4 @@ Part 4 looks at **how to give future generations a voice in our decisions.**
 
 ---
 
-This document is also published on: [note (Japanese)](https://note.com/ttmori/n/ncdf3f11504d1)
+This document is also published on: [note (Japanese)](https://note.com/ttmori/n/ncdf3f11504d1) · [Substack (English)](https://ttmori.substack.com/p/sas-a-cap-that-only-moves-one-way)

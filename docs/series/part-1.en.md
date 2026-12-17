@@ -182,4 +182,4 @@ In Part 2, I'll lay out that new wiring diagram: **Planetary OS**. It has three 
 
 ---
 
-This document is also published on: [note (Japanese)](https://note.com/ttmori/n/nf4d1edd6c44a)
+This document is also published on: [note (Japanese)](https://note.com/ttmori/n/nf4d1edd6c44a) · [Substack (English)](https://ttmori.substack.com/p/why-hasnt-all-this-effort-changed)

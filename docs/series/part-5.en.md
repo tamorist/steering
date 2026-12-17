@@ -328,4 +328,4 @@ Part 6 asks **how this system can spread across countries without a world govern
 
 ---
 
-This document is also published on: [note (Japanese)](https://note.com/ttmori/n/n84695650a13b)
+This document is also published on: [note (Japanese)](https://note.com/ttmori/n/n84695650a13b) · [Substack (English)](https://ttmori.substack.com/p/not-sacrifice-but-gain-designing)
