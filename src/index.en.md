@@ -34,7 +34,7 @@ hide:
 | 3 minutes | [One-page overview](overview.md): the problem, the three proposals, and how they fit |
 | 15 minutes | [Start here](start.md): the whole idea in one read, with the reasoning behind it |
 | 10 minutes | [Why now?](why-now.md): why civilization must now learn to steer |
-| 15 minutes, as a researcher or organization | [The proposal in brief](brief.md): the design, how the parts fit, existing work, and open questions |
+| 20 minutes, as a researcher or organization | [The proposal in brief](brief.md): the design, how the parts fit, existing work, and open questions |
 | An interest in taking part, funding, or research | [Package proposal](package.md): roles, roadmap, risks, and what we are asking for |
 | A specific question | [Proposals A, B, C](proposals/a-youth-gcc.md), [the series](series/part-0.md), and the [Planetary OS FAQ](proposals/c-faq.md) |
 

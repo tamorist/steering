@@ -1,21 +1,33 @@
 # Steering Within Limits: The Proposal in Brief
 ### Rules under which reducing pays, people to carry them, and a channel to decisions
 
+
 **Brief for researchers, organizations, and institutions** — First edition (December 2026, working draft)
 
 
 !!! info "About this page"
-    For researchers, organizations, and institutions: the design, how the parts fit, its relation to existing work, and what is still open (about 15 minutes). For how the three proposals divide the work, the roadmap, the risks, and what we are asking for, see the package proposal [→](package.md). For the key points only, see the one-page overview [→](overview.md) (about 3 minutes); for the whole idea in plain words, see Start here [→](start.md).
+    For researchers, organizations, and institutions: the design, how the parts fit, its relation to existing work, and what is still open (about 20 minutes). For how the three proposals divide the work, the roadmap, the risks, and what we are asking for, see the package proposal [→](package.md). For the key points only, see the one-page overview [→](overview.md) (about 3 minutes); for the whole idea in plain words, see Start here [→](start.md).
 
 ---
 
-**In brief.** *Steering Within Limits* is a package of three proposals for a transition within planetary boundaries. **Planetary OS** is a blueprint for economic rules under which reducing pays: a one-way cap on fossil fuels where they enter the economy, most of the revenue returned to citizens as a dividend, and a thin, broad levy on large wealth and corporate profits that funds a long-term transition endowment. **Youth GCC**, a youth-led global citizens' congress with a citizens' assembly chosen by lot from all generations, takes up this blueprint as its first agenda. The **Global Citizen Will Platform** connects existing movements and carries the proposal to governments, courts, elections, and markets through lawful means. The package is designed to complement states and the UN, not to replace them. Every figure is illustrative, and the whole is published as a draft for criticism.
+**In brief**
+
+The move to a sustainable economy cannot be avoided. No country can come through the climate crisis, or keep its economy, on its own; if countries decide together to make the move, they can do both. *Steering Within Limits* is a package of three proposals for making that move within planetary boundaries.
+
+- **Planetary OS (what):** a blueprint for economic rules under which reducing pays.
+    - A one-way cap on fossil fuels where they enter the economy
+    - Most of the revenue returned to citizens as a dividend
+    - A thin, broad levy on large wealth and corporate profits, funding a long-term transition endowment
+- **Youth GCC (who):** a youth-led global citizens' congress, with a citizens' assembly chosen by lot from all generations. It takes up this blueprint as its first agenda.
+- **Global Citizen Will Platform (how):** a channel that connects existing movements and carries the proposal to governments, courts, elections, and markets through lawful means.
+
+The package is designed to complement states and the UN, not to replace them. Every figure is illustrative, and the whole is published as a draft for criticism.
 
 ---
 
 ## Contents
 
-1. The diagnosis: the rules, not the effort
+1. The diagnosis: no country can make it alone
 2. The architecture: blueprint, carriers, channel
 3. The green economic zone: concept and basic rules
 4. Two money flows: the dividend, and BEI into the PTE
@@ -27,9 +39,35 @@
 
 ---
 
-## 1. The diagnosis: the rules, not the effort
+## 1. The diagnosis: no country can make it alone
 
-Decades of research, funding, and activism have gone into the climate crisis, and global emissions have still not turned clearly downward. This proposal starts from a simple diagnosis: **the problem is not a lack of effort, goodwill, or technology, but rules under which reducing is a losing move.**
+The move to a sustainable economy is no longer a choice. It is already under way, and it will be completed one way or another: for every dollar now invested in fossil fuels, almost two go to clean energy. What remains open is only how: late and disorderly, or early and orderly. Choosing the best way through is the best investment, and the best security, a country can make.
+
+<figure markdown="span">
+  ![The transition cannot be avoided: two paths](assets/fig/en/W-12.png){ .fig-wide }
+  ![The transition cannot be avoided: two paths](assets/fig/en/W-12T.png){ .fig-tall }
+  <figcaption>The transition cannot be avoided: two paths</figcaption>
+</figure>
+
+On the present course, countries stand to lose three things at once.
+
+- **Their economy.** Fossil fuels must be bought abroad, and prices can surge, as they did in 2022; the EU alone spent about EUR 427 billion on fossil energy imports in 2023. The larger loss is the cost of delay. Each year of new investment in fossil infrastructure adds to assets that will have to be written off. By one estimate, more than USD 1 trillion of oil and gas assets could be stranded, with most of the losses falling on investors in advanced economies, including pension savers. Stranded assets lead to stranded systems: the industries, jobs, and public finances built around them. And countries that move late lose the new industries to those that move first.
+- **Their security.** This is an age of overlapping crises, in which pandemics, wars, energy shocks, and disasters can strike at the same time. Depending on a single source, whether for fuel or for clean technology, is a risk in every one of them. What protects a country is many sources of supply, and partners who help one another when a crisis comes.
+- **Their resilience.** Floods, droughts, and heat grow more frequent and more costly, and some risks become hard to insure.
+
+No country can answer this alone. A country that cuts its emissions on its own bears the cost, while the benefit spreads to everyone, and the climate keeps changing unless others act too. A country that builds new industries on its own has too small a market to make them cheap, and ends up in a race of subsidies with its neighbors. Alone, a country can win neither on the climate nor on the economy.
+
+Together, both become possible. If countries decide together to move to a sustainable economy, with one set of rules, one market, and a reduction path fixed in advance, the same steps that cut emissions also lower import bills, give new industries scale, spread supply chains, and return money to citizens. This is not a sacrifice made for the climate. It is **an economic strategy for survival: keeping the pain of the transition as small as possible and its gains as large as possible.** Many of these gains come soon and stay at home, while the climate benefit comes later and is shared. That is why countries can move before a crisis forces them to.
+
+<figure markdown="span">
+  ![Three losses, and the answer to each](assets/fig/en/W-14.png){ .fig-wide }
+  ![Three losses, and the answer to each](assets/fig/en/W-14T.png){ .fig-tall }
+  <figcaption>Three losses, and the answer to each</figcaption>
+</figure>
+
+The disorderly breakdown is where the present path leads, but it is not fate. It follows from a prisoner's dilemma, and a dilemma can be removed by changing the rules. Those who choose early and move first adapt to the new era, and their investments keep their value instead of being stranded.
+
+Why has this not happened already? Decades of research, funding, and activism have gone into the climate crisis, and global emissions have still not turned clearly downward. This proposal starts from a simple diagnosis: **the problem is not a lack of effort, goodwill, or technology, but rules under which reducing is a losing move.**
 
 Carbon pricing has been tried many times. Australia repealed its carbon price two years after introducing it. Canada scrapped its consumer carbon charge in 2025, even though most households were estimated to receive more in rebates than they paid. These systems ran into two barriers:
 
@@ -39,6 +77,10 @@ Carbon pricing has been tried many times. Australia repealed its carbon price tw
 Today's leaders are not so much unwilling as structurally bound: each answers to one country and to the next election. So the proposal does not begin by asking governments to act. It begins by **drafting a design that citizens can support, making that support visible, and asking those in power one question: "Will you connect to this?"** This changes who writes the first draft. It does not replace states.
 
 The underlying idea is to **steer within limits**: define the planet's physical boundaries as non-negotiable guardrails, leave as much freedom as possible inside them, correct course continually with data and pre-agreed rules, and set the goals democratically. It is neither central planning nor leaving everything to markets.
+
+The economy is the reason to start; it must not become a reason to turn back. When gains are slow to show, the temptation to loosen the rules grows. So the reduction itself is built to hold: the cap can only tighten, its pace is derived from the remaining carbon budget, and loosening the rules requires a double key (section 3). **The economy is why countries join; the cap is the promise that they will not turn back.**
+
+*Sources for the figures in this section: investment in clean energy and fossil fuels, IEA, [World Energy Investment 2024](https://www.iea.org/reports/world-energy-investment-2024/executive-summary); the EU's fossil energy import bill, Council of the EU, [document ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf); stranded oil and gas assets, Semieniuk et al., ["Stranded fossil-fuel assets translate to major losses for investors in advanced economies"](https://doi.org/10.1038/s41558-022-01373-x), *Nature Climate Change* (2022).*
 
 ---
 
@@ -84,10 +126,12 @@ The hardest question for any club is why anyone would move first. The answer thi
 - **Rules written by the members.** The industries that make societies resilient, such as power grids and storage, the processing and recycling of critical minerals, and protection against floods and heat, still lack shared rules. Founding members write them: how the carbon in a product is measured, what counts as low-carbon steel or cement, how minerals are traced, and what standard a flood defense or a heat-safe building should meet. Firms that already meet these rules start ahead in every member's market.
 - **The markets that will grow most.** The largest growth in clean energy lies ahead in emerging and developing economies. Outside China, they are home to about 65% of the world's population but attract less than 15% of global clean energy investment, largely because borrowing costs there are two to three times higher. In the IEA's 1.5°C scenario, investment in these economies rises from about USD 270 billion a year to USD 1.6 trillion by the early 2030s. PTE guarantees aim at exactly this barrier. As developing countries join, they gain investment, jobs, and a place in the supply chain, and firms across the club gain access to the markets that will grow most. Adaptation adds to this: as the PTE helps vulnerable members prepare for floods, droughts, and heat, demand grows across the club for resilience goods and services.
 - **A division of labor among members.** Members can share the work along a supply chain. Countries rich in minerals can move beyond extraction into processing and components. Others contribute machinery, advanced materials, engineering, finance, and insurance. Each member takes a part in a larger whole, instead of trying to build everything at home.
-- **Supply chains that are spread out.** For several clean technologies, most manufacturing capacity is now concentrated in a single country. Producing across many members makes supply more resilient to shocks. This closes the door to no one: the club is open to every country, including the largest producers.
+- **Supply chains that are spread out.** For several clean technologies, most manufacturing capacity is now concentrated in a single country. Producing across many members makes supply more resilient to shocks. Members can also agree in advance how to support one another in a supply crisis, for example by sharing stocks of critical materials. This closes the door to no one: the club is open to every country, including the largest producers.
 - **Money that stays at home.** Fossil-fuel import bills fall. The EU alone spent about EUR 427 billion on fossil energy imports in 2023. Carbon revenue is collected at home and returned to a country's own citizens, instead of being paid at another country's border.
 
 As an illustration only: a founding club of the EU, Japan, the United Kingdom, and South Korea would account for about a tenth of global fossil CO₂ emissions, but roughly a quarter of the world economy. Small in emissions, the club starts at its lowest reduction step. Large in markets, it offers scale from the start. And the club's market grows most not from its founders, but as developing countries join.
+
+*Sources for the figures in this section: the cost of solar power, IRENA, [Renewable Power Generation Costs in 2023](https://www.irena.org/Publications/2024/Sep/Renewable-Power-Generation-Costs-in-2023); investment and borrowing costs in emerging and developing economies, IEA, [Reducing the Cost of Capital](https://www.iea.org/reports/reducing-the-cost-of-capital/executive-summary) and [Scaling Up Private Finance for Clean Energy in Emerging and Developing Economies](https://www.iea.org/reports/scaling-up-private-finance-for-clean-energy-in-emerging-and-developing-economies/executive-summary); the concentration of manufacturing, IEA, [The State of Clean Technology Manufacturing](https://www.iea.org/reports/the-state-of-clean-technology-manufacturing/key-findings); the EU's fossil energy import bill, Council of the EU, [document ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf); shares of fossil CO₂ emissions, European Commission JRC, [EDGAR, 2025 report](https://edgar.jrc.ec.europa.eu/report_2025) (2024 data); share of the world economy, World Bank, [GDP (current US$)](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) (2024 data: the four together about USD 29 trillion of USD 111 trillion, or about 26%).*
 
 ### Four basic rules
 

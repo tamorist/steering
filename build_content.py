@@ -91,8 +91,17 @@ def find_illust(key, lang):
     return hits[0] if hits else None
 
 
-def img(rel_from_page, src, caption):
+def img(rel_from_page, src, caption, tall=None):
+    if tall:  # a tall variant (e.g. W-12T) replaces the wide figure on narrow screens; see extra.css
+        return (f'<figure markdown="span">\n  ![{caption}]({rel_from_page}{src}){{ .fig-wide }}\n'
+                f'  ![{caption}]({rel_from_page}{tall}){{ .fig-tall }}\n  <figcaption>{caption}</figcaption>\n</figure>')
     return f'<figure markdown="span">\n  ![{caption}]({rel_from_page}{src})\n  <figcaption>{caption}</figcaption>\n</figure>'
+
+
+def tall_of(prefix, lang):
+    """Return the copied tall variant of a W figure (FigW-12T_… / 図W-12T_…), if one exists."""
+    t = find_fig(FIG_W, prefix + "T")
+    return copy_fig(t, lang) if t else None
 
 
 def episode_no(path):
@@ -129,7 +138,8 @@ def transform(text, lang, src_path, depth):
             else:
                 f = find_fig(FIG_W, f"FigW-{key[2:]}") if key.startswith("W") else find_fig(FIG_EN, f"Fig{key}")
             if f:
-                out.append(img(up, copy_fig(f, "en"), cap))
+                tall = tall_of(f"FigW-{key[2:]}", "en") if key.startswith("W") else None
+                out.append(img(up, copy_fig(f, "en"), cap, tall))
                 skip_quote = line.startswith(">")
                 continue
         # Japanese placeholders
@@ -148,7 +158,8 @@ def transform(text, lang, src_path, depth):
                 f = find_fig(FIG_JA, f"図{ep}-{label}")
             if f:
                 cap = tail.strip(" *") or (extra if extra and "差し込み予定" not in extra else "") or unicodedata.normalize("NFC", os.path.basename(f))[:-4].split("_", 1)[1]
-                out.append(img(up, copy_fig(f, "ja"), cap))
+                tall = tall_of(f"図{label}", "ja") if label.startswith("W") else None
+                out.append(img(up, copy_fig(f, "ja"), cap, tall))
                 skip_quote = line.startswith(">")
                 continue
         out.append(line)

@@ -21,3 +21,10 @@
 .md-typeset table:not([class]) { font-size: .75rem; }
 @media (max-width: 600px) { .md-typeset .hero h1 { font-size: 2rem; } }
 .md-typeset .hero ~ p > img, .md-typeset > p > img { max-width: 900px; width: 100%; display: block; margin: 1rem auto; }
+
+/* Figures with a tall variant (e.g. W-12 / W-12T): the tall one replaces the wide one on phones */
+.md-typeset img.fig-tall { display: none; }
+@media screen and (max-width: 600px) {
+  .md-typeset img.fig-wide { display: none; }
+  .md-typeset img.fig-tall { display: inline; max-width: 100%; }
+}

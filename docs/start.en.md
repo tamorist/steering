@@ -10,6 +10,24 @@
 
 ---
 
+## The starting point: the transition cannot be avoided
+
+*Added in December 2026.*
+
+The move to a sustainable economy is already under way, and it will be completed one way or another. What remains open is how: late and disorderly, or early and orderly. On the present course, countries stand to lose three things at once: their economy, as money keeps flowing into fossil-fuel assets that will have to be written off; their security, as supplies depend on a few places in an age of overlapping crises; and their resilience, as disasters grow more frequent and more costly.
+
+No country can avoid this alone. A country that cuts back alone bears the cost while the benefit spreads to everyone, and a country that builds new industries alone has too small a market to make them cheap. Together, both become possible: the same transition protects the economy and the climate.
+
+<figure markdown="span">
+  ![Alone, a country can protect neither. Together, it can protect both](assets/fig/en/W-13.png){ .fig-wide }
+  ![Alone, a country can protect neither. Together, it can protect both](assets/fig/en/W-13T.png){ .fig-tall }
+  <figcaption>Alone, a country can protect neither. Together, it can protect both</figcaption>
+</figure>
+
+So this proposal is not a call for sacrifice. It is an economic strategy for survival: keeping the pain of the transition as small as possible and its gains as large as possible. Choosing the best way through is the best investment, and the best security, a country can make. The rest of this guide explains why it has not happened yet, and how such a decision can be built.
+
+---
+
 ## The argument in brief
 
 - The climate crisis has not been solved by effort, goodwill, or technology, because **the rules of the economy and of politics make reducing a losing move** for individuals, firms, and countries alike.
