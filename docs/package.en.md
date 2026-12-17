@@ -5,7 +5,7 @@
 
 
 !!! info "About this page"
-    For prospective partners, funders, and researchers: how the three proposals divide the work, how they will proceed, the risks, and what we are asking for (about 20 minutes). If you are new to the proposal, start with Start here [→](start.md) (about 15 minutes).
+    For prospective partners, funders, and researchers: how the three proposals divide the work, how they will proceed, the risks, and what we are asking for (about 20 minutes). For the design itself and its reasoning in a shorter read, see The proposal in brief [→](brief.md) (about 15 minutes). If you are new to the proposal, start with Start here [→](start.md) (about 15 minutes).
 
 ---
 

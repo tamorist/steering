@@ -37,6 +37,7 @@
 
 **Read more:**
 
+- The proposal in brief (about 15 minutes) [→](brief.md)
 - Package Proposal [→](package.md)
 - Planetary OS series [→](series/part-0.md) and proposal [→](proposals/c-summary.md)
 - Citizen Dividend Simulator [→](tools/simulator.md)

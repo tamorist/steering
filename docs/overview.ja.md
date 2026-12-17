@@ -37,6 +37,7 @@
 
 **詳しくは**
 
+- 提案の概説（約15分）[→](brief.md)
 - パッケージ提案書[→](package.md)
 - Planetary OS の連載[→](series/part-0.md)と提案書[→](proposals/c-summary.md)
 - 還元シミュレーター[→](tools/simulator.md)

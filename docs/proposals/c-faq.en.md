@@ -275,7 +275,7 @@ In pure cash terms they are. Their gains are indirect but substantial:
 - Climate damage that would spill back home is reduced.
 - They lead in setting the standards.
 
-And BEI falls on large wealth and corporate profits, not on their ordinary taxpayers.
+And BEI falls on large wealth and corporate profits, not on their ordinary taxpayers. For how these gains add up to one market large enough to build in, see E9.
 *See: §5.2 / Part 6*
 
 ### E5. Couldn't a country keep the club small to keep targets low?
@@ -313,6 +313,17 @@ The split should come from scientific review and democratic deliberation, includ
 - choosing a base year or period that does not reward delay
 
 *See: §4.2, §5.5 / Part 6*
+
+### E9. Are the club's benefits strong enough for the countries that move first?
+
+This is the decisive question, and we do not claim it is settled. The design's answer is one market large enough to build in, whose rules the founding members write.
+
+Clean industries become cheap when demand is large and steady; the average cost of solar electricity fell by about 90% between 2010 and 2023. Today, countries support these industries through separate national programs, which splits demand and invites a race of subsidies. A club with one set of rules, one border adjustment, and a reduction path fixed in advance gives products such as low-carbon steel and cement long, predictable demand across many countries at once. A product certified in one member is accepted in all, and members can jointly commit to buying low-carbon materials for public works. Founding members also write the rules that the industries of resilience still lack, from how product carbon is measured to what standard flood defenses should meet. Members can share the work along supply chains, and supply chains spread across many members are more resilient than ones concentrated in a single country; the club stays open to every country, including the largest producers. Fossil-fuel import bills fall, and carbon revenue is returned to a country's own citizens rather than paid at another country's border.
+
+Two kinds of size matter. The first is the founding market. As an illustration only, a founding club of the EU, Japan, the United Kingdom, and South Korea would account for about a tenth of global fossil CO₂ emissions but roughly a quarter of the world economy. The second, and larger, is the growth to come. Outside China, emerging and developing economies are home to about 65% of the world's population but attract less than 15% of global clean energy investment, largely because borrowing costs there are two to three times higher. In the IEA's 1.5°C scenario, investment in these economies rises from about USD 270 billion a year to USD 1.6 trillion by the early 2030s. PTE guarantees aim at exactly this barrier, so the club's market grows most as developing countries join, and adaptation adds demand for resilience goods and services.
+
+This builds on existing cooperation. The Climate Club, launched at COP28 in 2023, already brings about 40 members together on decarbonizing heavy industry, starting with steel and cement. Planetary OS adds shared rules for the whole economy, so that cooperation becomes one market. How large the founding market must be for the gains to outweigh the costs is something we want to estimate with economists and trade experts in the first stage.
+*See: §5.2, §5.5, §5.8 / Part 6*
 
 ---
 
@@ -376,6 +387,7 @@ Some objections point to problems that remain open. We list them here rather tha
 
 - **Exports.** Protecting exporters without breaking trade rules has no settled answer yet.
 - **Supply-side leakage.** How much extra fossil fuel non-members would burn as club demand falls, and how quickly the club must grow to keep this small, needs modelling.
+- **Incentives for first movers.** How large the founding club's market must be for its gains to outweigh the costs for the countries that move first needs economic and trade analysis (E9).
 - **Speed of club growth.** Whether the club can grow fast enough to stay within the 2°C budget is uncertain.
 - **Legal basis of BEI.** Its form under national and international law, and how far liability attribution can go, needs legal work.
 - **Measurement for the sufficiency-linked dividend.** Exactly which data, and what adjustments, need testing in pilots.

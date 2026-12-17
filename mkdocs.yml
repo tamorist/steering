@@ -72,9 +72,11 @@ plugins:
             Start Here: はじめての方へ
             Why Now: なぜ今か
             One-page overview: 1ページ概要
+            The proposal in brief: 提案の概説
             In pictures: 絵で見る提案
             Package proposal: パッケージ提案書
             Proposals: 3つの提案
+            The Package: 全体像
             "A — Youth GCC": "A：Youth GCC"
             "B — Global Citizen Will Platform": "B：Global Citizen Will Platform"
             "C — Planetary OS (summary)": "C：Planetary OS（要約）"
@@ -107,11 +109,13 @@ nav:
   - Home: index.md
   - Getting Started:
       - In pictures: pictures.md
+      - One-page overview: overview.md
       - Start Here: start.md
       - Why Now: why-now.md
-  - Proposals:
+  - The Package:
+      - The proposal in brief: brief.md
       - Package proposal: package.md
-      - One-page overview: overview.md
+  - Proposals:
       - "A — Youth GCC": proposals/a-youth-gcc.md
       - "B — Global Citizen Will Platform": proposals/b-platform.md
       - "C — Planetary OS (summary)": proposals/c-summary.md

@@ -26,6 +26,7 @@ PAGES = {
     "why-now": (f"{PKG}/Why_Now_Article_EN.md", f"{PKG}/なぜ今か_記事_JP.md"),
     "overview": (f"{PKG}/One_Page_Overview_EN.md", f"{PKG}/1ページ概要_JP.md"),
     "pictures": (f"{PKG}/In_Pictures_EN.md", f"{PKG}/絵で見る提案_JP.md"),
+    "brief": (f"{PKG}/Proposal_Brief_EN.md", f"{PKG}/提案の概説_JP.md"),
     "package": (f"{PKG}/Package_Proposal_EN.md", f"{PKG}/パッケージ提案_JP.md"),
     "proposals/a-youth-gcc": (f"{YGC}/Proposal_A_EN.md", f"{YGC}/提案A_JP.md"),
     "proposals/b-platform": (f"{GCW}/Proposal_B_EN.md", f"{GCW}/提案B_JP.md"),

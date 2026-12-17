@@ -353,6 +353,18 @@ Benefits are **allocated according to reduction performance**, so that "reducing
 
 BEI falls on large wealth and corporate profits, **not on ordinary taxpayers**.
 
+**One market large enough to build in.** For a first mover, the gains above add up to one thing: a shared market large enough for clean industries to grow, whose rules the founding members write.
+
+- **Scale.** Clean industries become cheap when demand is large and steady; the average cost of solar electricity fell by about 90% between 2010 and 2023. Today, national programs support these industries separately, which splits demand and invites a race of subsidies. The club offers one set of rules, one border adjustment, and a reduction path fixed in advance, so that products such as low-carbon steel and cement meet long, predictable demand across many countries at once.
+- **One market, not many.** A product certified in one member is accepted in all of them. Members can also commit jointly to buying low-carbon materials for public works, giving new plants their first customers.
+- **Rules written by the members.** The industries that make societies resilient, such as grids and storage, the processing and recycling of critical minerals, and protection against floods and heat, still lack shared rules. Founding members write them: how product carbon is measured, what counts as low-carbon steel or cement, how minerals are traced, and what standard flood defenses and heat-safe buildings should meet.
+- **The markets that will grow most.** Outside China, emerging and developing economies are home to about 65% of the world's population but attract less than 15% of global clean energy investment, largely because borrowing costs are two to three times higher. In the IEA's 1.5°C scenario, investment there rises from about USD 270 billion a year to USD 1.6 trillion by the early 2030s. PTE guarantees aim at this barrier. As developing countries join, they gain investment, jobs, and a place in the supply chain, and firms across the club gain access to these markets. As the PTE helps vulnerable members prepare for floods, droughts, and heat, demand for resilience goods and services grows as well.
+- **Division of labor.** Members share the work along a supply chain. Countries rich in minerals move beyond extraction into processing and components; others contribute machinery, advanced materials, engineering, finance, and insurance.
+- **Spread-out supply chains.** For several clean technologies, most manufacturing capacity is concentrated in a single country. Production across many members is more resilient to shocks. The club remains open to every country, including the largest producers.
+- **Money that stays at home.** The EU alone spent about EUR 427 billion on fossil energy imports in 2023. In the club, carbon revenue is collected at home and returned to a country's own citizens, instead of being paid at another country's border.
+
+As an illustration only: a founding club of the EU, Japan, the United Kingdom, and South Korea would account for about a tenth of global fossil CO₂ emissions but roughly a quarter of the world economy. It would start at the lowest reduction step (§5.5) while offering scale from the start, and its market would grow most as developing countries join. How large the founding market must be for these gains to outweigh the costs is an open question (FAQ E9, H).
+
 ### 5.3 Staying out costs
 
 - **Carbon border adjustment.** Imports from outside the club face the same carbon cost. A non-member faces a simple choice: collect that revenue at home and return it to its own citizens, or pay it at someone else's border.
