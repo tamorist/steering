@@ -46,9 +46,9 @@ The move to a sustainable economy is not one option among several. There are onl
 The move has already begun: for every dollar now invested in fossil fuels, almost two go to clean energy. But at its present speed, and in its present form, it will not succeed: current policies still point to about 2.8°C of warming this century, far beyond the Paris goals. What remains open is how: late and disorderly, or early and orderly. Choosing the best way through is the best investment, and the best security, a country can make.
 
 <figure markdown="span">
-  ![The transition cannot be avoided: two paths](assets/fig/en/W-12.png){ .fig-wide }
-  ![The transition cannot be avoided: two paths](assets/fig/en/W-12T.png){ .fig-tall }
-  <figcaption>The transition cannot be avoided: two paths</figcaption>
+  ![Only two outcomes: success or failure](assets/fig/en/W-12.png){ .fig-wide }
+  ![Only two outcomes: success or failure](assets/fig/en/W-12T.png){ .fig-tall }
+  <figcaption>Only two outcomes: success or failure</figcaption>
 </figure>
 
 On the present course, countries stand to lose three things at once.
