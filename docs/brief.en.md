@@ -17,7 +17,7 @@ The move to a sustainable economy has only two outcomes: it succeeds, or it fail
 - **Planetary OS (what):** a blueprint for economic rules under which reducing pays.
     - A one-way cap on fossil fuels where they enter the economy
     - Most of the revenue returned to citizens as a dividend
-    - A thin, broad levy on large wealth and corporate profits, funding a long-term transition endowment
+    - A levy on the large wealth and corporate profits built on past emissions, thin and broad for all, with a surcharge on those who gained most directly from fossil fuels, funding a long-term transition endowment
 - **Youth GCC (who):** a youth-led global citizens' congress, with a citizens' assembly chosen by lot from all generations. It takes up this blueprint as its first agenda.
 - **Global Citizen Will Platform (how):** a channel that connects existing movements and carries the proposal to governments, courts, elections, and markets through lawful means.
 
@@ -139,7 +139,7 @@ As an illustration only: a founding club of the EU, Japan, the United Kingdom, a
 
 1. **A one-way cap at the source.** Fossil fuels are capped where they enter the economy: at extraction, at import, and at large point sources. A few thousand points reach the whole economy without monitoring individuals. Every allowance is sold at auction. The cap declines each year at a pace derived from the remaining carbon budget, around 8% a year globally and faster for high-income countries. It can tighten faster, but it never loosens. The target is staying well below 2°C.
 2. **Revenue returned to citizens.** Most of the auction revenue goes back to every citizen as a dividend (Section 4), so the less you use, the more you keep.
-3. **A share from past beneficiaries.** A thin, broad levy on large wealth and corporate profits funds a long-term endowment (Section 4).
+3. **A share from past beneficiaries.** A levy on large wealth and corporate profits, thin and broad for all, with a surcharge on those who gained most directly from fossil fuels, funds a long-term endowment (Section 4).
 4. **A double key against backsliding.** In the countries that adopt the rules, changing them requires both scientific justification and approval by at least three-quarters of a citizens' assembly chosen by lot. The data are cross-verified across a distributed network of institutions.
 
 There is also a feedback loop. As rewards change behavior, demand for fossil fuels falls, the allowance price eases, and the rules can then tighten the cap faster. The more behavior changes, the faster emissions fall.
@@ -165,7 +165,7 @@ No one has to rule what is luxury and what is necessity. The price and the divid
 
 ### The stock: what was built on past emissions
 
-- **BEI (Benefit Equity Internalization)** is a thin, broad levy on the large wealth and corporate profits built across the fossil economy. As an illustration: 0.3–0.5% a year on the wealth of the world's top 1%, and about 5% on the profits of the world's 2,000 largest listed companies. That is on the order of USD 1 trillion a year if adopted worldwide (0.8–1.3 trillion), and several hundred billion dollars at the club stage. It does not fall on ordinary taxpayers.
+- **BEI (Benefit Equity Internalization)** asks those who built wealth on past emissions to share the cost of the past. It has two tiers from the start. The base rate is thin and broad, on the large wealth and corporate profits built across the fossil economy: as an illustration, 0.3–0.5% a year on the wealth of the world's top 1%, and about 5% on the profits of the world's 2,000 largest listed companies. A surcharge falls on those who gained most directly: a further ~5% on profits from producing fossil fuels, and 0.3–0.5% a year on the state funds that members built from fossil-fuel revenue. In all, that is on the order of USD 1 trillion a year if adopted worldwide (0.9–1.4 trillion), and several hundred billion dollars at the club stage. Liability attributed to individual firms, and legal recovery, are added later as data and institutions mature. It does not fall on ordinary taxpayers.
 - **The PTE (Planetary Transition Endowment)** holds the revenue as a long-term fund. It provides first-loss guarantees that lower the cost of capital for clean investment in developing countries, supports climate-vulnerable countries and independent science, funds **sufficiency rewards** for firms and regions that cut their use of fuel and materials, and pays for the majority-benefit top-up and a launch-phase top-up to the dividend.
 
 ### Why share the load this way

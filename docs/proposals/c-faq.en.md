@@ -150,7 +150,7 @@ Direct return lets millions of households adapt in their own way. Investment is 
 
 ### C1. Why should today's wealthy pay for emissions from decades ago?
 
-BEI does not punish individuals for past acts. It recognizes that large concentrations of wealth and corporate profits were **built on** the fossil economy, and that the cost of that economy was left to the atmosphere and to future generations. The levy is thin (about 0.3–0.5% on the wealth of the top 1% and about 0.3% on corporate profits, as illustrations) and broad, so no single group carries a heavy load. It falls on large wealth and profits, **not on ordinary taxpayers**.
+BEI does not punish individuals for past acts. It recognizes that large concentrations of wealth and corporate profits were **built on** the fossil economy, and that the cost of that economy was left to the atmosphere and to future generations. The base rate is thin (as illustrations, about 0.3–0.5% on the wealth of the top 1% and about 5% on the profits of the largest companies) and broad, so no single group carries a heavy load. Those who gained most directly, through profits and state funds drawn from extracting and supplying fossil fuels, pay a surcharge on top (§4.1). It falls on large wealth and profits, **not on ordinary taxpayers**.
 *See: §4.1 / Parts 2, 6*
 
 ### C2. Why not just make the fossil-fuel companies pay?
@@ -162,7 +162,7 @@ So Planetary OS weighs responsibility by position in the system, not by blame. I
 Each part of the proposal follows from this:
 
 - **Fuel suppliers** buy allowances where fuel enters the economy, under a cap that tightens every year. The cost reaches prices by design, and the revenue goes back to households.
-- **The gains of the past** spread far beyond fossil-fuel companies, so BEI falls thinly on all large concentrations of wealth and corporate profits, fossil-fuel interests included.
+- **The gains of the past** spread far beyond fossil-fuel companies, so BEI falls thinly on all large concentrations of wealth and corporate profits, fossil-fuel interests included. Those who gained most directly, from extracting and supplying fossil fuels, pay a surcharge on top, set by sector rather than by blame.
 - **Firms and regions** that cut their use of fuel and materials are rewarded, and workers and regions that depend on fossil fuels get Just Transition support.
 - **Households** that use more pay more through prices, and the equal dividend returns the same amount to everyone, so those who use little come out ahead. No one has to sort spending into luxuries and necessities. Households just short of break-even receive a top-up under the majority-benefit rule.
 
@@ -182,7 +182,7 @@ Some will try. As with the global minimum corporate tax, club members agree on a
 
 ### C4. Is around USD 1 trillion a year realistic?
 
-That figure assumes global adoption. At the club stage, members' share would be several hundred billion dollars a year. Both are orders of magnitude for planning, not forecasts. BEI also starts thin and broad and adds liability attribution and legal recovery only as data and institutions mature.
+That figure assumes global adoption. At the club stage, members' share would be several hundred billion dollars a year. Both are orders of magnitude for planning, not forecasts. BEI starts with a thin base rate and a surcharge set by sector, and adds firm-by-firm liability attribution and legal recovery only as data and institutions mature.
 *See: §4.1 / Part 6*
 
 ### C5. Why spend BEI on guarantees rather than grants to developing countries?

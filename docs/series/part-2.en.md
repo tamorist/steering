@@ -205,6 +205,8 @@ This module does two things:
 
 Trying to pin liability on each company and recover it in court from day one would mean years of conflict. So the approach is phased: **start thin and broad with BEI, then add liability attribution and legal recovery as data and institutions mature.**
 
+*Added in December 2026:* BEI now has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is still added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](../proposals/c-full.md) (§4.1).
+
 ### Module 2 — SAS: a cap that only moves one way
 
 This module keeps future emissions, the flow, within planetary limits.

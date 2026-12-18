@@ -211,7 +211,7 @@ Planetary OS is a set of operating rules for a world where **reducing pays**. It
 
 | Module | Content (illustrative) |
 |---|---|
-| 1. BEI and the PTE | **BEI** (Benefit Equity Internalization): a thin, broad levy on those who benefited most from the fossil economy. **PTE** (Planetary Transition Endowment): a lasting endowment that holds it, for investment, guarantees, and support |
+| 1. BEI and the PTE | **BEI** (Benefit Equity Internalization): a levy on those who benefited from the fossil economy, thin and broad for all, with a surcharge on those who gained most directly. **PTE** (Planetary Transition Endowment): a lasting endowment that holds it, for investment, guarantees, and support |
 | 2. SAS | A one-way cap on fossil fuels at the upstream point, with allowances sold at auction; the cap tightens faster when it can, and never loosens |
 | 3. Settlement and return | 90% of auction revenue returned directly to citizens, partly weighted toward those who use less; a majority-benefit rule tops up households just short of break-even so that at least 70% of people come out ahead |
 | 4. Tamper-resistance | A double key, scientific justification plus approval by citizens' representatives, protects the rules from backsliding |

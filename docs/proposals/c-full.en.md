@@ -47,7 +47,7 @@ That design produces two barriers:
 
 Planetary OS is a set of operating rules for society that builds in, from the start, the conditions needed to overcome both barriers. It has four modules:
 
-1. **BEI** — a thin, broad levy on those who benefited most from the fossil economy, managed as the **Planetary Transition Endowment (PTE)**
+1. **BEI** — a levy on those who benefited from the fossil economy, thin and broad for all, with a surcharge on those who gained from it most directly, managed as the **Planetary Transition Endowment (PTE)**
 2. **SAS** — a **one-way cap** on fossil fuels at the upstream point, with allowances sold at auction
 3. **Settlement and return** — 90% of auction revenue returned directly to citizens, partly weighted toward those who use less, so that **reducing pays**. A majority-benefit rule tops up households just short of break-even so that at least 70% of people come out ahead
 4. **Tamper-resistance and rule amendment** — distributed verification and a **double key** that prevents backsliding
@@ -155,19 +155,25 @@ Money flows in two streams, depending on its source:
 
 ### 4.1 BEI and the Planetary Transition Endowment (PTE)
 
-**Principle.** Cumulative historical emissions are a liability owed by those who built wealth and profit on them. BEI extends responsibility beyond emitters to **beneficiaries of the fossil economy**: large concentrations of wealth, corporate profits, and fossil-dependent state assets.
+**Principle.** Cumulative historical emissions are a liability owed by those who built wealth and profit on them. BEI extends responsibility beyond emitters to **beneficiaries of the fossil economy**: large concentrations of wealth, corporate profits, and fossil-dependent state assets. The gains were spread widely, but not evenly: some drew their wealth far more directly from fossil fuels than others. So BEI has **two tiers from the start**: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels. *(Revised in December 2026: the surcharge tier was added so that the levy reflects the degree of benefit from the start.)*
 
 **Scale (illustrative)**
 
 | Base | Approximate size | Rate | Annual yield |
 |---|---|---|---|
-| Wealth of the top 1% | ~USD 200 trillion | 0.3–0.5% | ~USD 0.6–1.0 trillion |
-| Profits of large companies (the world's 2,000 largest listed companies) | ~USD 5 trillion | ~5% | ~USD 0.25 trillion |
-| Total | — | — | **on the order of USD 1 trillion (0.8–1.3 trillion)** |
+| Base tier: wealth of the top 1% | ~USD 200 trillion | 0.3–0.5% | ~USD 0.6–1.0 trillion |
+| Base tier: profits of large companies (the world's 2,000 largest listed companies) | ~USD 5 trillion | ~5% | ~USD 0.25 trillion |
+| Surcharge: profits from producing oil and gas | ~USD 1.5 trillion (a typical recent year) | a further ~5% (about 10% in all) | ~USD 0.08 trillion |
+| Surcharge: state funds built from fossil-fuel revenue (member countries only) | USD 5 trillion or more | 0.3–0.5% | ~USD 0.02 trillion |
+| Total | — | — | **on the order of USD 1 trillion (0.9–1.4 trillion)** |
 
-The wealth figure is personal net wealth, which includes shares, so it already covers corporate assets indirectly; the corporate row is kept light for that reason. Sources: UBS Global Wealth Report (wealth) and the Forbes Global 2000, 2025 edition (profits). These figures assume global adoption. At the club stage, member countries' share would amount to several hundred billion dollars a year.
+The wealth figure is personal net wealth, which includes shares, so it already covers corporate assets indirectly; the corporate row is kept light for that reason. Profits from producing oil and gas are the industry's net income, which the IEA put at about USD 1.5 trillion in a typical recent year and close to USD 4 trillion in 2022; part of it is already counted in the base tier, and the surcharge adds to that. Coal would be covered in the same way. State funds built from fossil-fuel revenue include, for example, Norway's Government Pension Fund Global and several Gulf funds. No state can levy another state's fund, so this row applies only to member countries, as a contribution each agrees to. Sources: UBS Global Wealth Report (wealth), the Forbes Global 2000, 2025 edition (profits), oil and gas net income from IEA, World Energy Investment 2022 (about USD 4 trillion in 2022) and the IEA Executive Director's remarks reported by Reuters on 14 February 2023 (an average of about USD 1.5 trillion in recent years), and the funds' published figures. These figures assume global adoption. At the club stage, member countries' share would amount to several hundred billion dollars a year.
 
-**Phased approach.** Identifying firm-by-firm liability and recovering it through litigation from day one would mean years of conflict. BEI therefore **starts thin and broad**. As data and institutions mature, it adds liability attribution and legal recovery on top.
+**Phased approach.** Identifying firm-by-firm liability and recovering it through litigation from day one would mean years of conflict. Drawing the line by sector does not. BEI therefore proceeds in three steps:
+
+1. **From the start:** the base rate, thin and broad, and the surcharge on those who gained most directly. Both are set by sector and size, so neither waits for a finding against any single firm.
+2. **As data and institutions mature:** liability attributed to individual firms, for example by their share of historical emissions, is added on top.
+3. **Where the law allows:** legal recovery.
 
 **Use of the PTE**
 
@@ -633,7 +639,7 @@ Planetary OS deliberately builds on established ideas. Its contribution is to **
 |---|---|
 | Target | Staying well below 2°C |
 | Reduction pace | ~8% a year globally (faster for high-income countries); at club stage 3% → 5% → 7% → budget-derived rate |
-| BEI scale | On the order of USD 1 trillion a year globally (0.8–1.3 trillion; several hundred billion at club stage) |
+| BEI scale | On the order of USD 1 trillion a year globally (0.9–1.4 trillion, including the surcharge; several hundred billion at club stage) |
 | PTE allocation | Launch phase: 60% spent, 40% to principal; mature phase: 30% / 70% |
 | Auction revenue | 90% Citizen Dividend (60% universal, 40% sufficiency-linked); 10% Just Transition |
 | PTE top-up (launch phase) | About 10% of auction revenue, added to the universal dividend |
