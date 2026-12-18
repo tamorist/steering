@@ -10,11 +10,11 @@
 
 ---
 
-## The starting point: the transition cannot be avoided
+## The starting point: only two outcomes
 
 *Added in December 2026.*
 
-The move to a sustainable economy is already under way, and it will be completed one way or another. What remains open is how: late and disorderly, or early and orderly. On the present course, countries stand to lose three things at once: their economy, as money keeps flowing into fossil-fuel assets that will have to be written off; their security, as supplies depend on a few places in an age of overlapping crises; and their resilience, as disasters grow more frequent and more costly.
+The move to a sustainable economy has only two outcomes: it succeeds, or it fails and the foundations every economy rests on, a stable climate, food, water, and trade, begin to give way, with no country spared. Staying on the present course is not a third option but the slow road to failure. So the only choice is to bet on success. The move is already under way, but not yet fast enough to succeed. What remains open is how: late and disorderly, or early and orderly. On the present course, countries stand to lose three things at once: their economy, as money keeps flowing into fossil-fuel assets that will have to be written off; their security, as supplies depend on a few places in an age of overlapping crises; and their resilience, as disasters grow more frequent and more costly.
 
 No country can avoid this alone. A country that cuts back alone bears the cost while the benefit spreads to everyone, and a country that builds new industries alone has too small a market to make them cheap. Together, both become possible: the same transition protects the economy and the climate.
 

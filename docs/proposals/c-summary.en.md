@@ -15,7 +15,7 @@ This is one of three proposals behind the Youth-Led Global Citizens' Congress fo
 
 Proposals A and B answer *who* and *how*. Proposal C answers *what*. Planetary OS is the Youth GCC's first flagship mission.
 
-*Added in December 2026:* Planetary OS is also an economic strategy for survival. The move to a sustainable economy cannot be avoided, and no country can make it well alone, because cutting back alone is a losing move. Planetary OS gives countries a way to move together, so that the same transition protects their economy, their security, and their resilience as well as the climate. For what first movers gain, see the Full Proposal [→](c-full.md) (§5.2); for the argument in full, see section 1 of The proposal in brief [→](../brief.md).
+*Added in December 2026:* Planetary OS is also an economic strategy for survival. The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. Staying on the present course is not a third option but the slow road to failure, so the only choice is to bet on success. No country can make the move well alone, because cutting back alone is a losing move. Planetary OS gives countries a way to move together, so that the same transition protects their economy, their security, and their resilience as well as the climate. For what first movers gain, see the Full Proposal [→](c-full.md) (§5.2); for the argument in full, see section 1 of The proposal in brief [→](../brief.md).
 
 The full reasoning behind the design is set out in the companion series *Rewriting the Planet's OS* (8 parts).
 

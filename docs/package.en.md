@@ -9,7 +9,7 @@
 
 ---
 
-**The starting point** *(added December 2026)*. No country can come through the climate crisis, or keep its economy, on its own. The move to a sustainable economy cannot be avoided; what remains open is how. If countries decide to move together, they can protect their economy, their security, and their resilience, as well as the climate. Choosing the best way through is the best investment, and the best security, a country can make. This package is designed to make that decision possible. For the argument in full, see section 1 of The proposal in brief [→](brief.md).
+**The starting point** *(added December 2026)*. No country can come through the climate crisis, or keep its economy, on its own. The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. Staying on the present course is not a third option but the slow road to failure, so the only choice is to bet on success. What remains open is how. If countries decide to move together, they can protect their economy, their security, and their resilience, as well as the climate. Choosing the best way through is the best investment, and the best security, a country can make. This package is designed to make that decision possible. For the argument in full, see section 1 of The proposal in brief [→](brief.md).
 
 ### About this document
 

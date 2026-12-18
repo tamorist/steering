@@ -12,7 +12,7 @@
 
 **In brief**
 
-The move to a sustainable economy cannot be avoided. No country can come through the climate crisis, or keep its economy, on its own; if countries decide together to make the move, they can do both. *Steering Within Limits* is a package of three proposals for making that move within planetary boundaries.
+The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. No country can come through the climate crisis, or keep its economy, on its own; if countries decide together to make the move, they can do both. *Steering Within Limits* is a package of three proposals for making that move within planetary boundaries.
 
 - **Planetary OS (what):** a blueprint for economic rules under which reducing pays.
     - A one-way cap on fossil fuels where they enter the economy
@@ -41,7 +41,9 @@ The package is designed to complement states and the UN, not to replace them. Ev
 
 ## 1. The diagnosis: no country can make it alone
 
-The move to a sustainable economy is no longer a choice. It is already under way, and it will be completed one way or another: for every dollar now invested in fossil fuels, almost two go to clean energy. What remains open is only how: late and disorderly, or early and orderly. Choosing the best way through is the best investment, and the best security, a country can make.
+The move to a sustainable economy is not one option among several. There are only two outcomes. Either the move succeeds and the economy comes to run within the planet's limits, or it fails and the foundations every economy rests on, a stable climate, food, water, and trade, begin to give way. If it fails, no country wins, and the countries that held back are not spared. Staying on the present course is not a third option; it is the slow road to failure. So the only choice is to bet on success, and to make that bet as safe as it can be.
+
+The move has already begun: for every dollar now invested in fossil fuels, almost two go to clean energy. But at its present speed, and in its present form, it will not succeed: current policies still point to about 2.8°C of warming this century, far beyond the Paris goals. What remains open is how: late and disorderly, or early and orderly. Choosing the best way through is the best investment, and the best security, a country can make.
 
 <figure markdown="span">
   ![The transition cannot be avoided: two paths](assets/fig/en/W-12.png){ .fig-wide }
@@ -80,7 +82,7 @@ The underlying idea is to **steer within limits**: define the planet's physical 
 
 The economy is the reason to start; it must not become a reason to turn back. When gains are slow to show, the temptation to loosen the rules grows. So the reduction itself is built to hold: the cap can only tighten, its pace is derived from the remaining carbon budget, and loosening the rules requires a double key (section 3). **The economy is why countries join; the cap is the promise that they will not turn back.**
 
-*Sources for the figures in this section: investment in clean energy and fossil fuels, IEA, [World Energy Investment 2024](https://www.iea.org/reports/world-energy-investment-2024/executive-summary); the EU's fossil energy import bill, Council of the EU, [document ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf); stranded oil and gas assets, Semieniuk et al., ["Stranded fossil-fuel assets translate to major losses for investors in advanced economies"](https://doi.org/10.1038/s41558-022-01373-x), *Nature Climate Change* (2022).*
+*Sources for the figures in this section: investment in clean energy and fossil fuels, IEA, [World Energy Investment 2024](https://www.iea.org/reports/world-energy-investment-2024/executive-summary); warming under current policies, UNEP, [Emissions Gap Report 2025](https://www.unep.org/en/publications/report/emissions-gap-report-2025); the EU's fossil energy import bill, Council of the EU, [document ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf); stranded oil and gas assets, Semieniuk et al., ["Stranded fossil-fuel assets translate to major losses for investors in advanced economies"](https://doi.org/10.1038/s41558-022-01373-x), *Nature Climate Change* (2022).*
 
 ---
 

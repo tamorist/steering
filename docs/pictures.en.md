@@ -10,7 +10,7 @@ Decades of effort, goodwill, and new technology have not turned global emissions
 
 The six pictures below walk through that idea in order: the game we are in today, the new rules, sharing the burden of the past, protecting the rules, who carries them and how, and how they spread. All names, ratios, and figures are illustrative.
 
-## Before the pictures: the transition cannot be avoided
+## Before the pictures: only two outcomes
 
 *Added in December 2026.*
 
@@ -20,7 +20,7 @@ The six pictures below walk through that idea in order: the game we are in today
   <figcaption>The transition cannot be avoided: two paths</figcaption>
 </figure>
 
-The move to a sustainable economy is already under way, and it will be completed one way or another. What remains open is how: late and disorderly, or early and orderly. On the present course, money keeps flowing into fossil-fuel assets that will have to be written off, and the losses spread to the industries, jobs, and public finances built around them. No country can avoid this alone, because cutting back alone is a losing move. If countries decide to move together, the same transition protects their economy, their security, and their resilience. Choosing the best way through is the best investment, and the best security, a country can make. The six pictures below show how that choice can be built.
+The move to a sustainable economy has only two outcomes: it succeeds, or it fails and the foundations every economy rests on, a stable climate, food, water, and trade, begin to give way, with no country spared. Staying on the present course is not a third option but the slow road to failure. So the only choice is to bet on success. The move is already under way, but not yet fast enough to succeed. What remains open is how: late and disorderly, or early and orderly. On the present course, money keeps flowing into fossil-fuel assets that will have to be written off, and the losses spread to the industries, jobs, and public finances built around them. No country can avoid this alone, because cutting back alone is a losing move. If countries decide to move together, the same transition protects their economy, their security, and their resilience. Choosing the best way through is the best investment, and the best security, a country can make. The six pictures below show how that choice can be built.
 
 ## 1. Today: a game where cutting back costs you
 
