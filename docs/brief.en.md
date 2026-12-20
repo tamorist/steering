@@ -93,7 +93,14 @@ The window for an orderly transition is closing, but it is still open. We invite
 - Citizen Dividend Simulator [→](tools/simulator.md)
 - *Rewrite the Rules*: the proposal on one illustrated page (sister site) [↗](https://tamorist.github.io/rewrite/)
 
-*Sources: warming under current policies, UNEP, [Emissions Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc) (press release); the two-in-three likelihood, Carbon Brief, ["UNEP: New country climate plans 'barely move the needle' on expected warming"](https://www.carbonbrief.org/unep-new-country-climate-plans-barely-move-needle-on-expected-warming); tipping points, Armstrong McKay et al., [*Science*](https://doi.org/10.1126/science.abn7950) (2022); Hothouse Earth, Steffen et al., [*PNAS*](https://doi.org/10.1073/pnas.1810141115) (2018); future generations, the UN [Declaration on Future Generations](https://www.un.org/en/summit-of-the-future/pact-for-the-future) (2024) and the International Court of Justice, advisory opinion on the *Obligations of States in respect of Climate Change* (23 July 2025), para. 157, as quoted in C. Foster, [working paper](https://www.auckland.ac.nz/assets/law/Documents/2025/nzcel/2025%20Foster%20ICJ%20NZCEL%209.pdf) (New Zealand Centre for Environmental Law, 2025).*
+**Sources**
+
+- Warming under current policies: UNEP, [Emissions Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc) (press release)
+- The two-in-three likelihood: Carbon Brief, ["UNEP: New country climate plans 'barely move the needle' on expected warming"](https://www.carbonbrief.org/unep-new-country-climate-plans-barely-move-needle-on-expected-warming)
+- Tipping points: Armstrong McKay et al., ["Exceeding 1.5°C global warming could trigger multiple climate tipping points"](https://doi.org/10.1126/science.abn7950), *Science* (2022)
+- Hothouse Earth: Steffen et al., ["Trajectories of the Earth System in the Anthropocene"](https://doi.org/10.1073/pnas.1810141115), *PNAS* (2018)
+- Future generations: the UN [Declaration on Future Generations](https://www.un.org/en/summit-of-the-future/pact-for-the-future) (2024)
+- The International Court of Justice: advisory opinion on the *Obligations of States in respect of Climate Change* (23 July 2025), para. 157, as quoted in C. Foster, [working paper](https://www.auckland.ac.nz/assets/law/Documents/2025/nzcel/2025%20Foster%20ICJ%20NZCEL%209.pdf) (New Zealand Centre for Environmental Law, 2025)
 
 All names, ratios, figures, and organizational forms in this brief are **illustrative**. This document was written by one individual with extensive use of AI; on how AI was used and the author's responsibility, see About [→](about.md).
 

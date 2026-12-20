@@ -93,7 +93,14 @@
 - 市民配当シミュレーター[→](tools/simulator.md)
 - 「Rewrite the Rules」：提案を1枚の絵で（姉妹サイト）[↗](https://tamorist.github.io/rewrite/)
 
-*出典：今の政策のままでの気温上昇は UNEP『Emissions Gap Report 2026』の[発表資料](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc)。「3回に2回」は Carbon Brief「[UNEP: New country climate plans 'barely move the needle' on expected warming](https://www.carbonbrief.org/unep-new-country-climate-plans-barely-move-needle-on-expected-warming)」。転換点は Armstrong McKay ほか、[*Science*](https://doi.org/10.1126/science.abn7950)（2022年）。温室地球は Steffen ほか、[*PNAS*](https://doi.org/10.1073/pnas.1810141115)（2018年）。将来世代は、国連「[将来世代に関する宣言](https://www.un.org/en/summit-of-the-future/pact-for-the-future)」（2024年）と、国際司法裁判所の勧告的意見「気候変動に関する国の義務」（2025年7月23日）第157段落。第157段落の文言は、C. Foster の[ワーキングペーパー](https://www.auckland.ac.nz/assets/law/Documents/2025/nzcel/2025%20Foster%20ICJ%20NZCEL%209.pdf)（ニュージーランド環境法センター、2025年）の引用によります。*
+**出典**
+
+- 今の政策のままでの気温上昇：UNEP『Emissions Gap Report 2026』の[発表資料](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc)
+- 「3回に2回」：Carbon Brief「[UNEP: New country climate plans 'barely move the needle' on expected warming](https://www.carbonbrief.org/unep-new-country-climate-plans-barely-move-needle-on-expected-warming)」
+- 転換点：Armstrong McKay ほか「[Exceeding 1.5°C global warming could trigger multiple climate tipping points](https://doi.org/10.1126/science.abn7950)」*Science*（2022年）
+- 温室地球：Steffen ほか「[Trajectories of the Earth System in the Anthropocene](https://doi.org/10.1073/pnas.1810141115)」*PNAS*（2018年）
+- 将来世代：国連「[将来世代に関する宣言](https://www.un.org/en/summit-of-the-future/pact-for-the-future)」（2024年）
+- 国際司法裁判所：勧告的意見「気候変動に関する国の義務」（2025年7月23日）第157段落。文言は、C. Foster の[ワーキングペーパー](https://www.auckland.ac.nz/assets/law/Documents/2025/nzcel/2025%20Foster%20ICJ%20NZCEL%209.pdf)（ニュージーランド環境法センター、2025年）の引用によります
 
 この概説の名称、比率、数値、組織の形は、すべて**一例**です。本書は、一個人が AI を大いに使って書いたものです。AI の使い方と著者の責任については、このサイトについて[→](about.md)をご覧ください。
 
