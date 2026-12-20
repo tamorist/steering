@@ -105,3 +105,8 @@
 この概説の名称、比率、数値、組織の形は、すべて**一例**です。本書は、一個人が AI を大いに使って書いたものです。AI の使い方と著者の責任については、このサイトについて[→](about.md)をご覧ください。
 
 **連絡先：** 森　達哉 · [Substack](https://ttmori.substack.com) · [note](https://note.com/ttmori) · [X](https://x.com/ttmori) · [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSexBpD4BcRWIV--FuhMC9BxbP4I9fXl6pi9nxQPmX2bjivjqw/viewform)
+
+
+---
+
+この文書は、次の場所でも公開しています： [note（日本語）](https://note.com/ttmori/n/nc008a6247f7a) · [Substack（英語）](https://ttmori.substack.com/p/steering-within-limits-the-proposal)
