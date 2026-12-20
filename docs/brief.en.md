@@ -91,7 +91,7 @@ The window for an orderly transition is closing, but it is still open. We invite
 - Proposal C: Planetary OS (summary) [→](proposals/c-summary.md) · Full Proposal [→](proposals/c-full.md) · FAQ [→](proposals/c-faq.md)
 - Proposal A: Youth GCC [→](proposals/a-youth-gcc.md) · Proposal B: Global Citizen Will Platform [→](proposals/b-platform.md)
 - Citizen Dividend Simulator [→](tools/simulator.md)
-- *Rewrite the Rules*: the proposal on one illustrated page (sister site) [↗](https://tamorist.github.io/rewrite/)
+- *Rewrite the Rules*: why reducing is a losing move today, and how the three proposals change that, on one page (sister site) [↗](https://tamorist.github.io/rewrite/)
 
 **Sources**
 

@@ -91,7 +91,7 @@
 - 提案C：Planetary OS（要約）[→](proposals/c-summary.md)・本編[→](proposals/c-full.md)・FAQ[→](proposals/c-faq.md)
 - 提案A：Youth GCC[→](proposals/a-youth-gcc.md)・提案B：Global Citizen Will Platform[→](proposals/b-platform.md)
 - 市民配当シミュレーター[→](tools/simulator.md)
-- 「Rewrite the Rules」：提案を1枚の絵で（姉妹サイト）[↗](https://tamorist.github.io/rewrite/)
+- 「ルールを書き換える」：今は減らすと損をする理由と、それを変える3つの提案を、1ページで（姉妹サイト）[↗](https://tamorist.github.io/rewrite/)
 
 **出典**
 
