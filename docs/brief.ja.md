@@ -43,7 +43,9 @@
 
 持続可能な経済への移行は、いくつかある選択肢の一つではありません。結末は2つしかありません。一つは、移行に成功し、経済が地球の限界の内側で回るようになることです。もう一つは、移行に失敗し、あらゆる経済が頼っている土台――安定した気候、食料、水、交易――が崩れていくことです。失敗したときに、勝つ国はありません。動かなかった国も、逃れられません。今の進路を続けることは、3つ目の道ではなく、失敗へゆっくり向かう道です。だから、成功に賭けるしかありません。そして、その賭けを、できるだけ確かなものにしなければなりません。
 
-移行は、すでに始まっています。今では、化石燃料に1ドルが投資されるごとに、クリーンエネルギーには2ドル近くが投資されています。しかし、今の速さと進め方のままでは、成功には届きません。今の政策のままでは、今世紀の気温上昇は約2.8℃に達し、パリ協定の目標を大きく超えると見込まれています。残っている問いは、どう移るかです。遅れて混乱の中で移るのか、早く秩序立てて移るのか。一番よい移り方を選ぶことが、国にとって最大の投資であり、最大の安全保障です。
+移行は、すでに始まっています。今では、化石燃料に1ドルが投資されるごとに、クリーンエネルギーには2ドル近くが投資されています。しかし、今の速さと進め方のままでは、成功には届きません。国連環境計画（UNEP）は、今の政策のままなら、今世紀中に気温上昇が約2.8℃に達し、その後も上がり続けると見込んでいます。ですが、これは控えめな見積もりです。「3回に2回は、ここまでに収まる」という値にすぎず、温暖化を自ら強めるはたらきや、まだ分かっていないことの分だけ、上振れの危険があります。研究では、1.5〜2℃でも、氷床、永久凍土、熱帯雨林などの転換点を越えるおそれがあり、2〜3℃では、その多くを越える可能性が高いとされています。慎重に見れば、早ければ約2℃で、地球が自ら温暖化を進める「温室地球」への道に入りうると警告する研究もあります。そうなれば、排出を減らしても温暖化は止まりません。気温がどこかで落ち着くという保証は、ありません。
+
+残っている問いは、どう移るかです。遅れて混乱の中で移るのか、早く秩序立てて移るのか。一番よい移り方を選ぶことが、国にとって最大の投資であり、最大の安全保障です。
 
 <figure markdown="span">
   ![結末は2つしかない：成功か、失敗か](assets/fig/ja/W-12.png){ .fig-wide }
@@ -82,7 +84,7 @@
 
 経済は、動き出す理由です。後戻りする理由にしてはいけません。利点がなかなか見えないとき、ルールを緩めたくなる力は強まります。そこで、削減そのものが崩れないように作っています。上限は締めることしかできず、その速さは残りの炭素予算から決まり、ルールを緩めるには「二重の鍵」が要ります（3章）。**経済は、国が加わる理由。上限は、後戻りしないという約束です。**
 
-*この章の数字の出典：クリーンエネルギーと化石燃料への投資は IEA『[World Energy Investment 2024](https://www.iea.org/reports/world-energy-investment-2024/executive-summary)』。今の政策のままでの気温上昇は UNEP『[Emissions Gap Report 2025](https://www.unep.org/en/publications/report/emissions-gap-report-2025)』。EU の化石エネルギー輸入額は EU 理事会の[文書 ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf)。石油・ガスの座礁資産は Semieniuk ほか「[Stranded fossil-fuel assets translate to major losses for investors in advanced economies](https://doi.org/10.1038/s41558-022-01373-x)」*Nature Climate Change*（2022年）。*
+*この章の数字の出典：クリーンエネルギーと化石燃料への投資は IEA『[World Energy Investment 2024](https://www.iea.org/reports/world-energy-investment-2024/executive-summary)』。今の政策のままでの気温上昇は UNEP『Emissions Gap Report 2026』の[発表資料](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc)。こうした見込みが「3回に2回」の値であることは Carbon Brief「[UNEP: New country climate plans 'barely move the needle' on expected warming](https://www.carbonbrief.org/unep-new-country-climate-plans-barely-move-needle-on-expected-warming)」。転換点は Armstrong McKay ほか「[Exceeding 1.5°C global warming could trigger multiple climate tipping points](https://doi.org/10.1126/science.abn7950)」*Science*（2022年）。温室地球は Steffen ほか「[Trajectories of the Earth System in the Anthropocene](https://doi.org/10.1073/pnas.1810141115)」*PNAS*（2018年）。EU の化石エネルギー輸入額は EU 理事会の[文書 ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf)。石油・ガスの座礁資産は Semieniuk ほか「[Stranded fossil-fuel assets translate to major losses for investors in advanced economies](https://doi.org/10.1038/s41558-022-01373-x)」*Nature Climate Change*（2022年）。*
 
 ---
 
