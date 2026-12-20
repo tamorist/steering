@@ -47,7 +47,7 @@ Planetary OS caps fossil fuels where they enter the economy and tightens the cap
 
 Pricing only today's emissions (the flow) puts the burden on today's households alone. So the large fortunes and corporate profits built on past emissions (the stock) also pay a thin, broad levy (BEI). It goes into a lasting fund, the PTE, on the order of USD 1 trillion a year in one estimate. The fund pays for clean energy in developing countries, ecosystem restoration, and top-ups to the dividend.
 
-BEI has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](proposals/c-full.md) (§4.1).
+BEI asks every large concentration of wealth and profit for a thin contribution, with a rate that rises step by step with how directly and how much each gained from fossil fuels: from all other sectors, to sectors built on fossil fuels as inputs, to the extraction and supply of fossil fuels. The steps are set roughly by sector and size, so no sector is singled out, and nothing waits for a finding against any single firm. Liability attributed to individual firms is added later. The illustrative total is on the order of USD 1 trillion a year (0.9–1.3 trillion). For details, see the Full Proposal [→](proposals/c-full.md) (§4.1).
 
 ## 4. Protecting the rules: two keys
 

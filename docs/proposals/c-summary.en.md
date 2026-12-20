@@ -49,7 +49,7 @@ Planetary OS is a set of operating rules for society that builds in, from the st
 ### Four modules
 
 1. **BEI (Benefit Equity Internalization): sharing historical liability.**
-   A levy on those who benefited from the fossil economy: a thin, broad base rate on large concentrations of wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from fossil fuels. One illustrative estimate puts global potential on the order of USD 1 trillion per year (0.9–1.4 trillion). The proceeds go into the **Planetary Transition Endowment (PTE)**, which invests in alternatives, provides first-loss guarantees to cut the cost of capital in developing countries, and funds ecosystem restoration.
+   A levy on those who benefited from the fossil economy: a thin contribution from every large concentration of wealth and profit, with a rate that rises step by step with how directly and how much each gained from fossil fuels. One illustrative estimate puts global potential on the order of USD 1 trillion per year (0.9–1.3 trillion). The proceeds go into the **Planetary Transition Endowment (PTE)**, which invests in alternatives, provides first-loss guarantees to cut the cost of capital in developing countries, and funds ecosystem restoration.
 2. **SAS (Scientific Automatic Stabilizers): a one-way cap on future emissions.**
    A cap on fossil fuels at the upstream point of extraction and import, with emission allowances sold at auction. The cap declines automatically at a pace derived from the remaining carbon budget: around 8% a year globally on average, and faster for high-income countries. The cap can tighten faster, but it never loosens.
 3. **Settlement and return: rewarding those who reduce.**

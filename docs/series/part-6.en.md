@@ -325,9 +325,9 @@ Rules fixed in advance are themselves a source of momentum.
 
 The key to delivering early benefits to founding members is the endowment funded by historical liability (BEI).
 
-BEI asks those who benefited from the fossil economy, meaning large concentrations of wealth and corporate profits, for a thin, broad contribution. In one illustrative estimate by the author, global adoption could raise **on the order of USD 1 trillion a year** (0.8–1.3 trillion), around ten times the USD 100 billion a year that developed countries pledged to developing countries in climate finance. Even at the club stage, members' share could amount to several hundred billion dollars a year.
+BEI asks those who benefited from the fossil economy, meaning large concentrations of wealth and corporate profits, for a thin, broad contribution. In one illustrative estimate by the author, global adoption could raise **on the order of USD 1 trillion a year** (0.9–1.3 trillion), around ten times the USD 100 billion a year that developed countries pledged to developing countries in climate finance. Even at the club stage, members' share could amount to several hundred billion dollars a year.
 
-BEI has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](../proposals/c-full.md) (§4.1).
+BEI asks every large concentration of wealth and profit for a thin contribution, with a rate that rises step by step with how directly and how much each gained from fossil fuels: from all other sectors, to sectors built on fossil fuels as inputs, to the extraction and supply of fossil fuels. The steps are set roughly by sector and size, so no sector is singled out, and nothing waits for a finding against any single firm. Liability attributed to individual firms is added later. For details, see the Full Proposal [→](../proposals/c-full.md) (§4.1).
 
 The endowment is not simply accumulated. Its use changes over time (the ratios are illustrative):
 

@@ -52,7 +52,7 @@ Three things have been missing, and each proposal fills one gap.
 - **Planetary OS (what): rules under which reducing pays.** A club of willing countries and cities shares one set of rules.
     - **A cap that only declines.** Fossil fuels are capped where they enter the economy (at extraction, at import, and at large point sources). The cap tightens every year and never loosens.
     - **A dividend for every citizen.** Most of the revenue is returned to everyone, so the less you use, the more you keep. The design ensures that at least 70% of people come out ahead.
-    - **A share of the past from those who gained from it (BEI).** Those who built large wealth on past emissions share the cost of the past: a thin base rate on large wealth and corporate profits, and a surcharge on those who gained most directly from fossil fuels.
+    - **A share of the past from those who gained from it (BEI).** Those who built large wealth on past emissions share the cost of the past: every large concentration of wealth and profit contributes thinly, and the rate rises step by step with how directly and how much each gained from fossil fuels.
     - **An endowment for the transition (PTE).** BEI revenue goes into a long-term fund that lowers the cost of clean investment in developing countries and supports climate-vulnerable countries.
     - **Joining pays; staying out costs.** Members gain energy security, one large market, and a head start in new industries. A border adjustment applies the same carbon cost to imports from outside the club.
     - **Rules that cannot be quietly undone.** Changing them requires both scientific justification and the approval of at least three-quarters of a citizens' assembly chosen by lot.
