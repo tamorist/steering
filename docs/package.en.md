@@ -9,7 +9,7 @@
 
 ---
 
-**The starting point** *(added December 2026)*. No country can come through the climate crisis, or keep its economy, on its own. The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. Staying on the present course is not a third option but the slow road to failure, so the only choice is to bet on success. What remains open is how. If countries decide to move together, they can protect their economy, their security, and their resilience, as well as the climate. Choosing the best way through is the best investment, and the best security, a country can make. This package is designed to make that decision possible. For the argument in full, see section 1 of The proposal in brief [→](brief.md).
+**The starting point.** No country can come through the climate crisis, or keep its economy, on its own. The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. Staying on the present course is not a third option but the slow road to failure, so the only choice is to bet on success. What remains open is how. If countries decide to move together, they can protect their economy, their security, and their resilience, as well as the climate. Choosing the best way through is the best investment, and the best security, a country can make. This package is designed to make that decision possible. For the argument in full, see section 1 of The proposal in brief [→](brief.md).
 
 ### About this document
 
@@ -64,9 +64,23 @@ The three are designed to work as one. Youth GCC launches with Planetary OS as i
 
 *The full argument, with data and figures, is in the companion essay "Why Now?" [→](why-now.md). This chapter gives the essentials.*
 
+**Only two outcomes.** The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. The move has begun, but at its present speed it will not succeed. The UN Environment Programme projects that current policies lead to about 2.8°C of warming this century, still rising after 2100. That is a conservative estimate. It is only the level that warming has a two-in-three chance of staying below, and self-reinforcing feedbacks and what is still unknown could push it higher. Research finds that several tipping points, in ice sheets, permafrost, and rainforests, may be crossed at 1.5 to 2°C, and that many more are likely at 2 to 3°C. Some researchers warn that, on a cautious reading, the Earth could enter a "Hothouse Earth" path at as little as about 2°C, after which warming would continue even as emissions fall. Nothing guarantees that warming will settle anywhere.
+
+**Three losses on the present course.** On the present course, countries stand to lose three things at once.
+
+- **Their economy.** Fossil fuels must be bought abroad, and prices can surge, as they did in 2022; the EU alone spent about EUR 427 billion on fossil energy imports in 2023. The larger loss is the cost of delay. Each year of new investment in fossil infrastructure adds to assets that will have to be written off. By one estimate, more than USD 1 trillion of oil and gas assets could be stranded, with most of the losses falling on investors in advanced economies, including pension savers. Stranded assets lead to stranded systems: the industries, jobs, and public finances built around them. And countries that move late lose the new industries to those that move first.
+- **Their security.** This is an age of overlapping crises, in which pandemics, wars, energy shocks, and disasters can strike at the same time. Depending on a single source, whether for fuel or for clean technology, is a risk in every one of them. What protects a country is many sources of supply, and partners who help one another when a crisis comes.
+- **Their resilience.** Floods, droughts, and heat grow more frequent and more costly, and some risks become hard to insure.
+
+<figure markdown="span">
+  ![Three losses, and the answer to each](assets/fig/en/W-14.png){ .fig-wide }
+  ![Three losses, and the answer to each](assets/fig/en/W-14T.png){ .fig-tall }
+  <figcaption>Three losses, and the answer to each</figcaption>
+</figure>
+
 **The diagnosis.** In fifty years, the world's population has doubled, annual fossil CO₂ emissions have more than doubled, and about 70% of all fossil CO₂ ever emitted has been released. Meanwhile, productivity gains are absorbed by overcompetition, and benefits flow into asset prices while daily life gets harder. Wealth and emissions are concentrated in the same hands: the top 10% by income hold about 76% of the world's wealth and produce about 48% of its emissions. The problem is not a shortage of resources or effort. It is a set of rules under which **everyone acting rationally produces a collective failure**.
 
-**Why existing tools fall short.** Treaties that need near-unanimous consent and policies that can be reversed at the next election were built for one-off agreements. The planetary crisis demands **continuous, system-wide management** within physical limits. Applying the old tools to it is a category error.
+**Why existing tools fall short.** Treaties that need near-unanimous consent and policies that can be reversed at the next election were built for one-off agreements. The planetary crisis demands **continuous, system-wide management** within physical limits. Applying the old tools to it is a category error. Cooperation has begun: the Climate Club, launched at COP28 in 2023 from Germany's G7 presidency, brings about 40 members together to decarbonize heavy industry, starting with steel and cement. What is still missing is shared rules for the whole economy, a cap, a return to citizens, and a border adjustment, that turn such cooperation into one market.
 
 **The transition.** Neither central planning nor market fundamentalism is the answer. What is needed is a shift from a **naturally arising civilization** to a **consciously steered civilization**:
 
@@ -80,6 +94,8 @@ Economic rules are human agreements, and they can be rewritten.
 **Why now is possible.** The tools exist: planetary data, digital payments, AI translation, and tested citizens' assemblies. Belief that more growth will make life better is fading, especially among the young. And crises will come; the speed of the response will depend on whether a working alternative is already designed and tested.
 
 This is not a call to become poorer or to overthrow anyone. It is a **graduation**: moving on from a system that has served its purpose, toward more time, more security, and a livable planet.
+
+*Sources for the additions in this chapter: warming under current policies, UNEP, [Emissions Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc) (press release); the two-in-three likelihood, Carbon Brief, ["UNEP: New country climate plans 'barely move the needle' on expected warming"](https://www.carbonbrief.org/unep-new-country-climate-plans-barely-move-needle-on-expected-warming); tipping points, Armstrong McKay et al., [*Science*](https://doi.org/10.1126/science.abn7950) (2022); Hothouse Earth, Steffen et al., [*PNAS*](https://doi.org/10.1073/pnas.1810141115) (2018); the EU's fossil energy import bill, Council of the EU, [document ST 6575/2025](https://data.consilium.europa.eu/doc/document/ST-6575-2025-INIT/en/pdf); stranded oil and gas assets, Semieniuk et al., ["Stranded fossil-fuel assets translate to major losses for investors in advanced economies"](https://doi.org/10.1038/s41558-022-01373-x), *Nature Climate Change* (2022).*
 
 ---
 

@@ -155,7 +155,7 @@ Money flows in two streams, depending on its source:
 
 ### 4.1 BEI and the Planetary Transition Endowment (PTE)
 
-**Principle.** Cumulative historical emissions are a liability owed by those who built wealth and profit on them. BEI extends responsibility beyond emitters to **beneficiaries of the fossil economy**: large concentrations of wealth, corporate profits, and fossil-dependent state assets. The gains were spread widely, but not evenly: some drew their wealth far more directly from fossil fuels than others. So BEI has **two tiers from the start**: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels. *(Revised in December 2026: the surcharge tier was added so that the levy reflects the degree of benefit from the start.)*
+**Principle.** Cumulative historical emissions are a liability owed by those who built wealth and profit on them. BEI extends responsibility beyond emitters to **beneficiaries of the fossil economy**: large concentrations of wealth, corporate profits, and fossil-dependent state assets. The gains were spread widely, but not evenly: some drew their wealth far more directly from fossil fuels than others. So BEI has **two tiers from the start**: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels.
 
 **Scale (illustrative)**
 

@@ -12,8 +12,6 @@
 
 ## The starting point: only two outcomes
 
-*Added in December 2026.*
-
 The move to a sustainable economy has only two outcomes: it succeeds, or it fails and the foundations every economy rests on, a stable climate, food, water, and trade, begin to give way, with no country spared. Staying on the present course is not a third option but the slow road to failure. So the only choice is to bet on success. The move is already under way, but not yet fast enough to succeed. What remains open is how: late and disorderly, or early and orderly. On the present course, countries stand to lose three things at once: their economy, as money keeps flowing into fossil-fuel assets that will have to be written off; their security, as supplies depend on a few places in an age of overlapping crises; and their resilience, as disasters grow more frequent and more costly.
 
 No country can avoid this alone. A country that cuts back alone bears the cost while the benefit spreads to everyone, and a country that builds new industries alone has too small a market to make them cheap. Together, both become possible: the same transition protects the economy and the climate.
@@ -119,7 +117,7 @@ The incentive also changes direction. Today, using less is a private cost. Under
 
 The stock of CO₂ in the atmosphere was built up over generations, and the gains from it were not evenly shared. Planetary OS asks those who benefited most to take on part of that historical liability, through a **thin, broad levy on very large concentrations of wealth and corporate profits**. (In the proposal this is called **BEI**, Benefit Equity Internalization. One illustrative estimate puts its global potential on the order of USD 1 trillion a year (0.8–1.3 trillion).)
 
-*Added in December 2026:* BEI now has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is still added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](proposals/c-full.md) (§4.1).
+BEI has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](proposals/c-full.md) (§4.1).
 
 The proceeds go into a long-term fund, the **Planetary Transition Endowment (PTE)**. It invests in alternatives, provides first-loss guarantees that lower the cost of capital for clean energy in developing countries, funds ecosystem restoration, and in the launch phase adds a top-up to the Citizen Dividend. This addresses the first barrier directly: **the cost no longer falls only on today's ordinary households.**
 

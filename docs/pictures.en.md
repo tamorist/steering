@@ -12,8 +12,6 @@ The six pictures below walk through that idea in order: the game we are in today
 
 ## Before the pictures: only two outcomes
 
-*Added in December 2026.*
-
 <figure markdown="span">
   ![Only two outcomes: success or failure](assets/fig/en/W-12.png){ .fig-wide }
   ![Only two outcomes: success or failure](assets/fig/en/W-12T.png){ .fig-tall }
@@ -49,7 +47,7 @@ Planetary OS caps fossil fuels where they enter the economy and tightens the cap
 
 Pricing only today's emissions (the flow) puts the burden on today's households alone. So the large fortunes and corporate profits built on past emissions (the stock) also pay a thin, broad levy (BEI). It goes into a lasting fund, the PTE, on the order of USD 1 trillion a year in one estimate. The fund pays for clean energy in developing countries, ecosystem restoration, and top-ups to the dividend.
 
-*Added in December 2026:* BEI now has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is still added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](proposals/c-full.md) (§4.1).
+BEI has two tiers from the start: a thin base rate on all large wealth and corporate profits, and a surcharge on the profits and state funds drawn directly from extracting and supplying fossil fuels, so that the levy reflects how directly each gained. Liability attributed to individual firms is added later. With the surcharge, the illustrative total is on the order of USD 1 trillion a year (0.9–1.4 trillion). For details, see the Full Proposal [→](proposals/c-full.md) (§4.1).
 
 ## 4. Protecting the rules: two keys
 
