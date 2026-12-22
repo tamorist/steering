@@ -2,11 +2,11 @@
 ### A call for global cooperation to redesign the systems of our civilization, within the planet's physical limits and for the rights of future generations
 
 
-**For researchers, organizations, and institutions** — Second edition (December 2026, working draft)
+Second edition (December 2026, working draft)
 
 
 !!! info "About this page"
-    A short call to researchers, organizations, and institutions: why global cooperation is needed now, what we propose, and what we are asking of you (about 10 minutes). For the key points only, see the one-page overview [→](overview.md) (about 3 minutes). For the full design, the roadmap, and the risks, see the package proposal [→](package.md). For the whole idea in plain words, see Start here [→](start.md).
+    A short call for global cooperation: why it is needed now, what we propose, and what we are asking of you (about 10 minutes). For the key points only, see the one-page overview [→](overview.md) (about 3 minutes). For the full design, the roadmap, and the risks, see the package proposal [→](package.md). For the whole idea in plain words, see Start here [→](start.md).
 
 ---
 
