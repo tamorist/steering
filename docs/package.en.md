@@ -5,11 +5,11 @@
 
 
 !!! info "About this page"
-    For prospective partners, funders, and researchers: how the three proposals divide the work, how they will proceed, the risks, and what we are asking for (about 20 minutes). For the design itself and its reasoning, see The proposal in brief [→](brief.md) (about 20 minutes). If you are new to the proposal, start with Start here [→](start.md) (about 15 minutes).
+    For prospective partners, funders, and researchers: how the three proposals divide the work, how they will proceed, the risks, and what we are asking for (about 20 minutes). For a short introduction, see The proposal in brief [→](brief.md) (about 10 minutes). For the design itself and its reasoning, see the Full Proposal for Planetary OS [→](proposals/c-full.md). If you are new to the proposal, start with Start here [→](start.md) (about 15 minutes).
 
 ---
 
-**The starting point.** No country can come through the climate crisis, or keep its economy, on its own. The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. Staying on the present course is not a third option but the slow road to failure, so the only choice is to bet on success. What remains open is how. If countries decide to move together, they can protect their economy, their security, and their resilience, as well as the climate. Choosing the best way through is the best investment, and the best security, a country can make. This package is designed to make that decision possible. For the argument in full, see section 1 of The proposal in brief [→](brief.md).
+**The starting point.** No country can come through the climate crisis, or keep its economy, on its own. The move to a sustainable economy has only two outcomes: it succeeds, or it fails and no country is spared. Staying on the present course is not a third option but the slow road to failure, so the only choice is to bet on success. What remains open is how. If countries decide to move together, they can protect their economy, their security, and their resilience, as well as the climate. Choosing the best way through is the best investment, and the best security, a country can make. This package is designed to make that decision possible. For the argument in full, see section 1.
 
 ### About this document
 
